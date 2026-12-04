@@ -15,10 +15,10 @@ Com dados reais, os blocos da Rede Bitcoin chegam "ao acaso", como num processo 
 |---|---|
 | [`slides/`](slides/Slides-Trabalho-Final-Probabilidade.pdf) | Apresentação (PDF, 10 slides) |
 | [`relatorio/`](relatorio/Relatorio-Trabalho-Final-Probabilidade.pdf) | Relatório (PDF, 7 páginas) |
-| `codigo/` | `analise.py` (funções), `baixar-dados.py` (download), `figuras.py`, notebook executado e seu construtor |
-| `dados/` | `blocos.csv` (20.000 blocos), `LEIAME-DADOS.txt` (origem, parâmetros, SHA-256) e `download.log` |
-| `resultados/` | CSV e `resumo.json` com os números citados |
-| `figuras/` | Gráficos em PNG |
+| [`codigo/`](codigo/) | `analise.py` (funções), `baixar-dados.py` (download), `figuras.py`, notebook executado e seu construtor |
+| [`dados/`](dados/) | `blocos.csv` (20.000 blocos), `LEIAME-DADOS.txt` (origem, parâmetros, SHA-256) e `download.log` |
+| [`resultados/`](resultados/) | CSV e `resumo.json` com os números citados |
+| [`figuras/`](figuras/) | Gráficos em PNG |
 
 ## Dados
 - Fonte: API pública `https://mempool.space/api/v1/blocks/{altura}`.
