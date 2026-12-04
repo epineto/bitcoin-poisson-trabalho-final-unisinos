@@ -1,0 +1,9 @@
+Dados: blocos do Bitcoin (mempool.space)
+Download: 2026-11-21 01:42:21 UTC
+Fonte: https://mempool.space/api/v1/blocks/{altura} (15 blocos por chamada)
+Altura do topo na hora do download: 976817 (janela termina 6 blocos antes)
+Janela: alturas 956812 a 976811 (20000 blocos; 0 ausentes)
+Datas (timestamp declarado): 2026-07-05 17:33:06 UTC a 2026-11-21 00:52:31 UTC
+Colunas: altura, timestamp, mediantime, tx_count, difficulty
+Pausa entre chamadas: 0.35s; backoff exponencial ate 120s; 8 tentativas
+SHA-256 de blocos.csv: cf5f75ce34ccde73e8b1d2db26b15d7d97e13fba02be2850a06c0a8f8af9ef38

@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "Se você usar este material, cite-o como abaixo."
+title: "Os blocos do Bitcoin chegam como um processo de Poisson?"
+type: software
+date-released: 2026-12-04
+year: 2026
+license: MIT
+url: "https://github.com/epineto/bitcoin-poisson-trabalho-final-unisinos"
+repository-code: "https://github.com/epineto/bitcoin-poisson-trabalho-final-unisinos"
+keywords:
+  - Poisson
+  - Exponencial
+  - Bitcoin
+  - Monte Carlo
+  - bootstrap
+  - Unisinos
+authors:
+  - family-names: "Nascimento Neto"
+    given-names: "Epitácio Vicente do"
+    affiliation: "Programa de Pós-Graduação em Computação Aplicada (PPGCA), Unisinos"
